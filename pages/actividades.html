@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Actividades — Asistente de Viajes</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">Asistente de Viajes</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="destinos.html">Destinos</a></li>
+      <li><a href="clima.html">Clima</a></li>
+      <li><a href="actividades.html" class="active">Actividades</a></li>
+      <li><a href="resumen.html">Mi Viaje</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </nav>
+
+  <section class="actividades-section">
+    <div style="margin-bottom:2.5rem;">
+      <h1 class="section-title" style="text-align:left;">Actividades <span>sugeridas</span></h1>
+      <p style="color:var(--color-muted);">Selecciona un destino para ver las actividades recomendadas.</p>
+    </div>
+
+    <div class="act-dest-selector">
+      <label for="destinoSelect">Destino seleccionado</label>
+      <select id="destinoSelect">
+        <option value="">— Elige un destino —</option>
+      </select>
+    </div>
+
+    <div id="destinoInfo" style="display:none; margin-bottom:2rem; padding:1.5rem; background:var(--color-card); border:1px solid var(--color-border); border-radius:var(--radius);">
+      <div style="display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;">
+        <span id="destInfoEmoji" style="font-size:3rem;"></span>
+        <div>
+          <h2 id="destInfoNombre" style="font-family:var(--font-display);font-size:1.6rem;color:var(--color-white);font-weight:700;"></h2>
+          <p id="destInfoPais" style="color:var(--color-muted);"></p>
+          <p id="destInfoDesc" style="color:var(--color-muted);font-size:0.9rem;margin-top:0.3rem;"></p>
+        </div>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;gap:0.8rem;flex-wrap:wrap;">
+        <a href="clima.html" class="btn-outline" style="font-size:0.85rem;padding:0.5rem 1.2rem;">🌤 Ver clima</a>
+        <button class="btn-primary" id="guardarDestinoBtn" style="font-size:0.85rem;padding:0.5rem 1.4rem;">Guardar en mi viaje</button>
+      </div>
+    </div>
+
+    <div class="act-grid" id="actGrid">
+      <p style="color:var(--color-muted); grid-column:1/-1; text-align:center; padding:3rem 0;">
+        Elige un destino para ver sus actividades recomendadas.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Asistente de Viajes — Proyecto académico · Programación Web II · Javier Ochoa</p>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/actividades.js"></script>
+</body>
+</html>

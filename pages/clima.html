@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clima — Asistente de Viajes</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">Asistente de Viajes</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="destinos.html">Destinos</a></li>
+      <li><a href="clima.html" class="active">Clima</a></li>
+      <li><a href="actividades.html">Actividades</a></li>
+      <li><a href="resumen.html">Mi Viaje</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </nav>
+
+  <section class="clima-section">
+    <div class="page-header" style="padding:0 0 2rem;">
+      <h1 class="section-title">Consulta el <span>clima</span></h1>
+      <p>Ingresa una ciudad o selecciona un destino para ver las condiciones meteorológicas en tiempo real.</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="ciudadInput" placeholder="Ej: Cartagena, Bogotá, Lima..." />
+      <button class="btn-primary" id="buscarBtn">Consultar</button>
+    </div>
+
+    <div style="margin-bottom:2rem;">
+      <p style="font-size:0.82rem;color:var(--color-muted);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:0.8rem;">Destinos rápidos</p>
+      <div style="display:flex;gap:0.6rem;flex-wrap:wrap;" id="quickButtons">
+      </div>
+    </div>
+
+    <div class="weather-card" id="weatherCard">
+      <div class="weather-top">
+        <div>
+          <div class="weather-city" id="wCity">—</div>
+          <div class="weather-country" id="wCountry">—</div>
+        </div>
+        <div style="text-align:right;">
+          <div class="weather-icon" id="wIcon">🌤</div>
+          <div class="weather-temp" id="wTemp">—</div>
+          <div class="weather-desc" id="wDesc">—</div>
+        </div>
+      </div>
+      <div class="weather-details">
+        <div class="w-detail">
+          <div class="w-detail-label">Sensación</div>
+          <div class="w-detail-val" id="wFeels">—</div>
+        </div>
+        <div class="w-detail">
+          <div class="w-detail-label">Humedad</div>
+          <div class="w-detail-val" id="wHumidity">—</div>
+        </div>
+        <div class="w-detail">
+          <div class="w-detail-label">Viento</div>
+          <div class="w-detail-val" id="wWind">—</div>
+        </div>
+        <div class="w-detail">
+          <div class="w-detail-label">Visibilidad</div>
+          <div class="w-detail-val" id="wVisibility">—</div>
+        </div>
+        <div class="w-detail">
+          <div class="w-detail-label">Presión</div>
+          <div class="w-detail-val" id="wPressure">—</div>
+        </div>
+        <div class="w-detail">
+          <div class="w-detail-label">Mín / Máx</div>
+          <div class="w-detail-val" id="wMinMax">—</div>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem;text-align:center;">
+        <button class="btn-primary" id="guardarClimaBtn">Guardar en mi viaje ✈</button>
+      </div>
+    </div>
+
+    <div id="weatherStatus"></div>
+  </section>
+
+  <footer class="footer">
+    <p>Asistente de Viajes — Proyecto académico · Programación Web II · Javier Ochoa</p>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/clima.js"></script>
+  <script src="../config.js"></script>
+</body>
+</html>

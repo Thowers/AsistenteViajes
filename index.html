@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Asistente de Viajes</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">Asistente de Viajes</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="pages/destinos.html">Destinos</a></li>
+      <li><a href="pages/clima.html">Clima</a></li>
+      <li><a href="pages/actividades.html">Actividades</a></li>
+      <li><a href="pages/resumen.html">Mi Viaje</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Planificación inteligente</p>
+      <h1 class="hero-title">Tu próxima aventura<br><span>empieza aquí</span></h1>
+      <p class="hero-subtitle">Descubre destinos, consulta el clima y planifica actividades en un solo lugar.</p>
+      <div class="hero-actions">
+        <a href="pages/destinos.html" class="btn-primary">Explorar destinos</a>
+        <a href="pages/clima.html" class="btn-outline">Ver clima</a>
+      </div>
+    </div>
+    <div class="hero-cards">
+      <div class="float-card" id="fc1">
+        <span class="fc-icon">🌤</span>
+        <div>
+          <p class="fc-label">Clima actualizado</p>
+          <p class="fc-value">API en tiempo real</p>
+        </div>
+      </div>
+      <div class="float-card" id="fc2">
+        <span class="fc-icon">🗺</span>
+        <div>
+          <p class="fc-label">Destinos</p>
+          <p class="fc-value">+20 lugares</p>
+        </div>
+      </div>
+      <div class="float-card" id="fc3">
+        <span class="fc-icon">🎒</span>
+        <div>
+          <p class="fc-label">Actividades</p>
+          <p class="fc-value">Personalizadas</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2 class="section-title">¿Cómo funciona?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-num">01</div>
+        <h3>Elige tu destino</h3>
+        <p>Explora nuestra selección de destinos nacionales e internacionales, filtra por tipo de viaje y encuentra el lugar ideal.</p>
+        <a href="pages/destinos.html" class="feature-link">Ver destinos →</a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-num">02</div>
+        <h3>Consulta el clima</h3>
+        <p>Integración en tiempo real con OpenWeatherMap para conocer temperatura, lluvia y condiciones de cualquier ciudad.</p>
+        <a href="pages/clima.html" class="feature-link">Ver clima →</a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-num">03</div>
+        <h3>Planifica actividades</h3>
+        <p>Recibe sugerencias de actividades culturales, gastronómicas y de aventura adaptadas al destino y la temporada.</p>
+        <a href="pages/actividades.html" class="feature-link">Ver actividades →</a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-num">04</div>
+        <h3>Revisa tu resumen</h3>
+        <p>Consulta el resumen completo de tu viaje: destino, clima esperado y actividades planificadas en una sola vista.</p>
+        <a href="pages/resumen.html" class="feature-link">Ver resumen →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-destinations">
+    <h2 class="section-title">Destinos destacados</h2>
+    <div class="dest-grid" id="featuredGrid">
+      <!-- Rendered by JS -->
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Asistente de Viajes — Proyecto académico · Programación Web II · Javier Ochoa</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

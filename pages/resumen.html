@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi Viaje — Asistente de Viajes</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">Asistente de Viajes</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="destinos.html">Destinos</a></li>
+      <li><a href="clima.html">Clima</a></li>
+      <li><a href="actividades.html">Actividades</a></li>
+      <li><a href="resumen.html" class="active">Mi Viaje</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </nav>
+
+  <section class="resumen-section">
+    <div style="margin-bottom:2.5rem;">
+      <h1 class="section-title" style="text-align:left;">Resumen de <span>tu viaje</span></h1>
+      <p style="color:var(--color-muted);">Aquí encontrarás el destino, clima y actividades que has guardado.</p>
+    </div>
+
+    <div class="resumen-card">
+      <h2>📍 Destino seleccionado</h2>
+      <div id="resumenDestino">
+        <div class="resumen-empty">No has seleccionado un destino aún. <a href="destinos.html" style="color:var(--color-accent);">Explorar destinos →</a></div>
+      </div>
+    </div>
+
+    <div class="resumen-card">
+      <h2>🌤 Clima guardado</h2>
+      <div id="resumenClima">
+        <div class="resumen-empty">No has consultado el clima aún. <a href="clima.html" style="color:var(--color-accent);">Ver clima →</a></div>
+      </div>
+    </div>
+
+    <div class="resumen-card">
+      <h2>🎒 Actividades del destino</h2>
+      <div id="resumenActividades">
+        <div class="resumen-empty">Selecciona un destino para ver sus actividades.</div>
+      </div>
+    </div>
+
+    <div class="resumen-actions">
+      <button class="btn-outline" id="limpiarBtn">🗑 Limpiar viaje</button>
+      <a href="destinos.html" class="btn-primary">Cambiar destino</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Asistente de Viajes — Proyecto académico · Programación Web II · Javier Ochoa</p>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/resumen.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Destinos — Asistente de Viajes</title>
+  <link rel="stylesheet" href="../css/styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">Asistente de Viajes</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="destinos.html" class="active">Destinos</a></li>
+      <li><a href="clima.html">Clima</a></li>
+      <li><a href="actividades.html">Actividades</a></li>
+      <li><a href="resumen.html">Mi Viaje</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </nav>
+
+  <div class="page-header">
+    <h1 class="section-title">Explora <span>destinos</span></h1>
+    <p>Encuentra el lugar perfecto para tu próxima aventura. Filtra por tipo de viaje y selecciona el que más te inspire.</p>
+  </div>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="Todos">Todos</button>
+    <button class="filter-btn" data-filter="Playa">🏖 Playa</button>
+    <button class="filter-btn" data-filter="Historia">🏛 Historia</button>
+    <button class="filter-btn" data-filter="Naturaleza">🌿 Naturaleza</button>
+    <button class="filter-btn" data-filter="Gastronomía">🍽 Gastronomía</button>
+    <button class="filter-btn" data-filter="Aventura">🧗 Aventura</button>
+    <button class="filter-btn" data-filter="Cultura">🎨 Cultura</button>
+    <button class="filter-btn" data-filter="Ciudad">🏙 Ciudad</button>
+  </div>
+
+  <section class="destinations-section">
+    <div class="dest-grid" id="destinosGrid"></div>
+  </section>
+
+  <footer class="footer">
+    <p>Asistente de Viajes — Proyecto académico · Programación Web II · Javier Ochoa</p>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/destinos.js"></script>
+</body>
+</html>
